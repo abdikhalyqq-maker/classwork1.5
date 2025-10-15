@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        background-color: hsl(234, 29%, 20%);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        overflow: hidden;
+    }
+
+    .container {
+        background-color: white;
+        width: 800px;
+        height: 500px;
+        padding: 15px;
+        display: flex;
+        justify-content: left;
+        align-items: center;
+        border-radius: 25px;
+    }
+
+    .text {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+        margin: 10px;
+    }
+
+    .left img {
+        width: 20px;
+    }
+
+    .right img {
+        border-radius: 25px;
+        width: 340px;
+        margin-left: 50px;
+    }
+
+    .subscribe {
+        background-color: hsl(234, 29%, 20%);
+        color: white;
+        padding: 12px;
+        width: 100%;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin: 10px 0;
+    }
+
+    .email {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border: 1px solid hsl(0, 0%, 58%);
+        border-radius: 5px;
+    }
+
+    h2 {
+        color: hsl(234, 29%, 20%);
+    }
+
+    p {
+        color: hsl(234, 29%, 20%);
+    }
+
+    span {
+        color: hsl(234, 29%, 20%);
+    }
+
+    h5 {
+        color: hsl(234, 29%, 20%);
+    }
+</style>
+
+<body>
+    <div class="container">
+        <div class="left">
+            <h1>Stay updated!</h1>
+            <p>Join 60,000+ product managers receiving monthly updates on:</p>
+            <div class="text">
+                <img src="/assets/images/icon-success.svg">
+                <span>Product discovery and building what matters</span>
+            </div>
+            <div class="text">
+                <img src="/assets/images/icon-success.svg">
+                <span>Measuring to ensure updates are a success</span>
+            </div>
+            <div class="text">
+                <img src="/assets/images/icon-success.svg">
+                <span>And much more</span>
+            </div>
+            <h5>Email address</h5>
+
+            <input type="text" class="email" placeholder="email@company.com">
+
+            <button class="subscribe">Subscribe to monthly newsletter</button>
+        </div>
+        <div class="right">
+            <img src="/assets/images/illustration-sign-up-desktop.svg">
+        </div>
+    </div>
+</body>
+
+</html>
